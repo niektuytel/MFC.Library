@@ -1,0 +1,115 @@
+﻿{
+  "supported_versions": [
+    "1.0"
+  ],
+  "monaco_editor_suggestions": [
+    {
+      "label": "ModbusTcpClient",
+      "kind": "Class",
+      "insertText": "ModbusTcpClient({ \"host\": \"${1:192.168.1.10}\", \"port\": ${2:502}, \"timeOut\": ${3:3}, \"unitIdentifier\": ${4:1}${5:, \"register\": ${6:null}}${7:, \"valueIs\": ${8:null}} })",
+      "insertTextRules": "InsertAsSnippet",
+      "documentation": {
+        "value": "Constructor: initialize the Modbus TCP client with a settings dict (host, port, timeOut, unitIdentifier, optional register/valueIs)."
+      }
+    },
+    {
+      "label": "close",
+      "kind": "Method",
+      "insertText": "close()",
+      "insertTextRules": "InsertAsSnippet",
+      "documentation": {
+        "value": "Close the socket connection."
+      }
+    },
+    {
+      "label": "read_holding_registers",
+      "kind": "Method",
+      "insertText": "read_holding_registers(${1:address}, ${2:count})",
+      "insertTextRules": "InsertAsSnippet",
+      "documentation": {
+        "value": "Read one or more holding registers."
+      }
+    },
+    {
+      "label": "read_input_registers",
+      "kind": "Method",
+      "insertText": "read_input_registers(${1:address}, ${2:count})",
+      "insertTextRules": "InsertAsSnippet",
+      "documentation": {
+        "value": "Read one or more input registers."
+      }
+    },
+    {
+      "label": "write_register",
+      "kind": "Method",
+      "insertText": "write_register(${1:address}, ${2:value})",
+      "insertTextRules": "InsertAsSnippet",
+      "documentation": {
+        "value": "Write a single value to a register."
+      }
+    },
+    {
+      "label": "write_registers",
+      "kind": "Method",
+      "insertText": "write_registers(${1:address}, ${2:values})",
+      "insertTextRules": "InsertAsSnippet",
+      "documentation": {
+        "value": "Write multiple values to registers."
+      }
+    },
+    {
+      "label": "host",
+      "kind": "Property",
+      "insertText": "host",
+      "insertTextRules": "InsertAsSnippet",
+      "documentation": {
+        "value": "Modbus server IP address or hostname."
+      }
+    },
+    {
+      "label": "port",
+      "kind": "Property",
+      "insertText": "port",
+      "insertTextRules": "InsertAsSnippet",
+      "documentation": {
+        "value": "Modbus server port (default 502)."
+      }
+    },
+    {
+      "label": "timeout",
+      "kind": "Property",
+      "insertText": "timeout",
+      "insertTextRules": "InsertAsSnippet",
+      "documentation": {
+        "value": "Connection timeout in seconds."
+      }
+    },
+    {
+      "label": "unit",
+      "kind": "Property",
+      "insertText": "unit",
+      "insertTextRules": "InsertAsSnippet",
+      "documentation": {
+        "value": "Modbus slave unit identifier."
+      }
+    },
+    {
+      "label": "transaction_id",
+      "kind": "Property",
+      "insertText": "transaction_id",
+      "insertTextRules": "InsertAsSnippet",
+      "documentation": {
+        "value": "Internal transaction identifier."
+      }
+    },
+    {
+      "label": "sock",
+      "kind": "Property",
+      "insertText": "sock",
+      "insertTextRules": "InsertAsSnippet",
+      "documentation": {
+        "value": "Underlying socket connection."
+      }
+    }
+  ]
+}

@@ -1,0 +1,79 @@
+﻿{
+  "supported_versions": [
+    "1.0"
+  ],
+  "monaco_editor_suggestions": [
+    {
+      "label": "FtpClient",
+      "kind": "Class",
+      "insertText": "FtpClient(${1:host}, ${2:port=21}, timeout=${3:10})",
+      "insertTextRules": "InsertAsSnippet",
+      "documentation": {
+        "value": "FTP client for connecting to a server and performing basic file operations."
+      }
+    },
+    {
+      "label": "connect",
+      "kind": "Method",
+      "insertText": "connect()",
+      "insertTextRules": "InsertAsSnippet",
+      "documentation": {
+        "value": "Establish control connection to the FTP server and expect a 220 response code."
+      }
+    },
+    {
+      "label": "login",
+      "kind": "Method",
+      "insertText": "login(\"${1:username}\", \"${2:password}\")",
+      "insertTextRules": "InsertAsSnippet",
+      "documentation": {
+        "value": "Authenticate with the server using USER/PASS commands."
+      }
+    },
+    {
+      "label": "list_dir",
+      "kind": "Method",
+      "insertText": "list_dir(\"${1:path=}\")",
+      "insertTextRules": "InsertAsSnippet",
+      "documentation": {
+        "value": "Retrieve a listing of the specified directory (or root if none) and return it as a list of lines."
+      }
+    },
+    {
+      "label": "download_file",
+      "kind": "Method",
+      "insertText": "download_file(\"${1:remote_path}\", \"${2:local_path}\")",
+      "insertTextRules": "InsertAsSnippet",
+      "documentation": {
+        "value": "Download a file from the FTP server to the local filesystem."
+      }
+    },
+    {
+      "label": "upload_file",
+      "kind": "Method",
+      "insertText": "upload_file(\"${1:local_path}\", \"${2:remote_path}\")",
+      "insertTextRules": "InsertAsSnippet",
+      "documentation": {
+        "value": "Upload a local file to the remote FTP server."
+      }
+    },
+    {
+      "label": "delete_file",
+      "kind": "Method",
+      "insertText": "delete_file(\"${1:remote_path}\")",
+      "insertTextRules": "InsertAsSnippet",
+      "documentation": {
+        "value": "Delete a file on the remote FTP server."
+      }
+    },
+    {
+      "label": "close",
+      "kind": "Method",
+      "insertText": "close()",
+      "insertTextRules": "InsertAsSnippet",
+      "documentation": {
+        "value": "Send QUIT and close the control connection socket."
+      }
+    }
+  ]
+}

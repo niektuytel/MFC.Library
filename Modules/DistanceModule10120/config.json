@@ -1,0 +1,25 @@
+{
+  "supported_versions": [
+    "1.0"
+  ],
+  "monaco_editor_suggestions": [
+    {
+      "label": "DistanceModule10120",
+      "kind": "Class",
+      "insertText": "DistanceModule10120()",
+      "insertTextRules": "InsertAsSnippet",
+      "documentation": {
+        "value": "class DistanceModule10120()"
+      }
+    },
+    {
+      "label": "read_distance",
+      "kind": "Method",
+      "insertText": "read_distance()",
+      "insertTextRules": "InsertAsSnippet",
+      "documentation": {
+        "value": "read_distance() -> list[int | None]\n\nReturn a list of distances (mm), one per configured sensor bus. None if no valid reading."
+      }
+    }
+  ]
+}

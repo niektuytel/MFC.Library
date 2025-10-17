@@ -1,0 +1,25 @@
+﻿{
+  "supported_versions": [
+    "1.0"
+  ],
+  "monaco_editor_suggestions": [
+    {
+      "label": "HttpClient",
+      "kind": "Class",
+      "insertText": "HttpClient()",
+      "insertTextRules": "InsertAsSnippet",
+      "documentation": {
+        "value": "Creates an HTTP client."
+      }
+    },
+    {
+      "label": "request",
+      "kind": "Method",
+      "insertText": "request(\"${1:url}\", \"${2:method}\", headers=${3:{}}, body=${4:None}, timeout=${5:120000})",
+      "insertTextRules": "InsertAsSnippet",
+      "documentation": {
+        "value": "Performs an HTTP request.\n\n- `url` (str): The target URL.\n- `method` (str): The HTTP method to use (e.g. 'GET', 'POST').\n- `headers` (dict, optional): HTTP headers.\n- `body` (str or dict, optional): Request body.\n- `timeout` (int, optional): Timeout in milliseconds (default: 120000).\n\nReturns a dict: `{ code, content, headers }`. Code is -1 if an error occurred."
+      }
+    }
+  ]
+}

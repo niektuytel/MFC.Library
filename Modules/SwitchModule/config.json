@@ -1,0 +1,41 @@
+{
+  "supported_versions": [ "1.0" ],
+  "monaco_editor_suggestions": [
+    {
+      "label": "SwitchModule",
+      "kind": "Class",
+      "insertText": "SwitchModule(relay_pins=${1:(13, 14)}, test_pins=${2:(18, 42)})",
+      "insertTextRules": "InsertAsSnippet",
+      "documentation": {
+        "value": "class SwitchModule(relay_pins=(13, 14), test_pins=(18, 42))\n\nDriver for a relay switch module with up to two relays. Performs a presence check via GPIO42 → GPIO18 loopback. Relay pins are configurable and initialized as outputs."
+      }
+    },
+    {
+      "label": "_check_module_presence",
+      "kind": "Method",
+      "insertText": "_check_module_presence()",
+      "insertTextRules": "InsertAsSnippet",
+      "documentation": {
+        "value": "_check_module_presence() -> None\n\nVerifies that the SwitchModule is physically connected by testing GPIO42 → GPIO18 loopback. Raises an exception if the module is not detected."
+      }
+    },
+    {
+      "label": "set_relay",
+      "kind": "Method",
+      "insertText": "set_relay(index=${1:0}, state=${2:True})",
+      "insertTextRules": "InsertAsSnippet",
+      "documentation": {
+        "value": "set_relay(index: int, state: bool) -> None\n\nSets the state of a relay.\n\nArgs:\n  index (int): Relay index (0 or 1).\n  state (bool): True = ON, False = OFF.\n\nRaises:\n  ValueError: If index is invalid."
+      }
+    },
+    {
+      "label": "get_relay_state",
+      "kind": "Method",
+      "insertText": "get_relay_state(index=${1:0})",
+      "insertTextRules": "InsertAsSnippet",
+      "documentation": {
+        "value": "get_relay_state(index: int) -> bool\n\nReads the state of a relay.\n\nArgs:\n  index (int): Relay index (0 or 1).\n\nReturns:\n  bool: True if ON, False if OFF.\n\nRaises:\n  ValueError: If index is invalid."
+      }
+    }
+  ]
+}

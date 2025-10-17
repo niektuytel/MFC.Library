@@ -1,0 +1,25 @@
+{
+  "supported_versions": [
+    "1.0"
+  ],
+  "monaco_editor_suggestions": [
+    {
+      "label": "HumidityModuleSHT40",
+      "kind": "Class",
+      "insertText": "HumidityModuleSHT40(allowed_addresses=(0x44, 0x45, 0x46))",
+      "insertTextRules": "InsertAsSnippet",
+      "documentation": {
+        "value": "class HumidityModuleSHT40(allowed_addresses=(0x44, 0x45, 0x46))\n\nDriver for up to two SHT40 humidity/temperature sensors on separate SoftI2C buses.\nVerifies module presence via GPIO1->GPIO3 loopback.\nDefault sensor addresses: 0x44, 0x45, 0x46.\n\nExpected SDA/SCL pin pairs: (38,39) and (40,41)."
+      }
+    },
+    {
+      "label": "read_environment",
+      "kind": "Method",
+      "insertText": "read_environment()",
+      "insertTextRules": "InsertAsSnippet",
+      "documentation": {
+        "value": "read_environment() -> list[tuple[float, float] | None]\n\nReturns a list with one entry per active sensor: (temp_c, rh_pct).\nNone indicates a failed reading on that bus."
+      }
+    }
+  ]
+}

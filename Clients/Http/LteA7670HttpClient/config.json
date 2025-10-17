@@ -1,0 +1,25 @@
+﻿{
+  "supported_versions": [
+    "1.0"
+  ],
+  "monaco_editor_suggestions": [
+    {
+      "label": "LteHttpClient",
+      "kind": "Class",
+      "insertText": "LteHttpClient(lte_module=${1:LteModuleA7670()}, apn=\"${2:internet}\", skip_bringup=${3:False}, sslctx_id=${4:1})",
+      "insertTextRules": "InsertAsSnippet",
+      "documentation": {
+        "value": "Production-ready HTTP/HTTPS client over LTE (SIMCom A7670). Parameters: lte_module (driver or None), apn (default 'internet'), skip_bringup (bool), sslctx_id (int TLS context)."
+      }
+    },
+    {
+      "label": "request",
+      "kind": "Method",
+      "insertText": "request(\"${1:http://example.com}\", \"${2:GET}\", headers=${3:None}, body=${4:None}, timeout=${5:60000}, content_type=\"${6:text/plain}\", chunk_size=${7:1024}, retries=${8:0}, reset_on_fail=${9:True})",
+      "insertTextRules": "InsertAsSnippet",
+      "documentation": {
+        "value": "Send an HTTP request via LTE.\nSignature: request(url, method, headers=None, body=None, timeout=60000, content_type='text/plain', chunk_size=1024, retries=0, reset_on_fail=True)\nBody can be bytes/bytearray/str/dict. If a dict is provided, content_type is forced to 'application/json'.\nReturns a dict: { 'code': int, 'content': bytes|str, 'headers': dict }. For HEAD, 'content' is empty bytes."
+      }
+    }
+  ]
+}

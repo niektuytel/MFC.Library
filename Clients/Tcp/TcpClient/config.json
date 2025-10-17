@@ -1,0 +1,52 @@
+﻿{
+  "supported_versions": [
+    "1.0"
+  ],
+  "monaco_editor_suggestions": [
+    {
+      "label": "TcpClient",
+      "kind": "Class",
+      "insertText": "TcpClient(\"${1:host}\", ${2:port})",
+      "insertTextRules": "InsertAsSnippet",
+      "documentation": {
+        "value": "Constructor: store host, port and initialize socket placeholder."
+      }
+    },
+    {
+      "label": "connect",
+      "kind": "Method",
+      "insertText": "connect()",
+      "insertTextRules": "InsertAsSnippet",
+      "documentation": {
+        "value": "Resolve address and open TCP connection."
+      }
+    },
+    {
+      "label": "send",
+      "kind": "Method",
+      "insertText": "send(${1:bytes})",
+      "insertTextRules": "InsertAsSnippet",
+      "documentation": {
+        "value": "Send raw bytes (ensuring trailing newline)."
+      }
+    },
+    {
+      "label": "receive",
+      "kind": "Method",
+      "insertText": "receive(bufsize: ${1:1024}, timeout: ${2:5})",
+      "insertTextRules": "InsertAsSnippet",
+      "documentation": {
+        "value": "Read up to `bufsize` bytes with optional timeout."
+      }
+    },
+    {
+      "label": "close",
+      "kind": "Method",
+      "insertText": "close()",
+      "insertTextRules": "InsertAsSnippet",
+      "documentation": {
+        "value": "Cleanly close the socket if open."
+      }
+    }
+  ]
+}

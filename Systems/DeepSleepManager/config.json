@@ -1,0 +1,50 @@
+{
+  "supported_versions": [ "1.0" ],
+  "monaco_editor_suggestions": [
+    {
+      "label": "DeepSleepManager",
+      "kind": "Class",
+      "insertText": "DeepSleepManager(verbose=${1:False})",
+      "insertTextRules": "InsertAsSnippet",
+      "documentation": {
+        "value": "class DeepSleepManager(verbose=False)\n\nHandles deep sleep cycles, boot counting, and wake diagnostics for ESP32 boards using MicroPython.\n\nArgs:\n  verbose (bool): Enable console output for debugging."
+      }
+    },
+    {
+      "label": "_load_boot_count",
+      "kind": "Method",
+      "insertText": "_load_boot_count()",
+      "insertTextRules": "InsertAsSnippet",
+      "documentation": {
+        "value": "_load_boot_count() -> int\n\nLoads and increments the boot count stored in RTC memory.\n\nReturns:\n  int: The incremented boot count.\n\nNotes:\n  Automatically handles invalid or missing RTC memory contents."
+      }
+    },
+    {
+      "label": "show_status",
+      "kind": "Method",
+      "insertText": "show_status()",
+      "insertTextRules": "InsertAsSnippet",
+      "documentation": {
+        "value": "show_status() -> None\n\nPrints diagnostic information about the last reset and wake reason.\n\nOutputs include:\n  - Whether the reset was caused by deep sleep.\n  - The wake reason.\n  - The current boot count."
+      }
+    },
+    {
+      "label": "on_wake",
+      "kind": "Method",
+      "insertText": "on_wake(callback=${1:my_function})",
+      "insertTextRules": "InsertAsSnippet",
+      "documentation": {
+        "value": "on_wake(callback: callable) -> None\n\nRegisters a callback function to execute after the device wakes from deep sleep.\n\nArgs:\n  callback (callable): Function to be called after wake-up.\n\nNotes:\n  The callback receives the current boot count as its only argument."
+      }
+    },
+    {
+      "label": "sleep",
+      "kind": "Method",
+      "insertText": "sleep(sleep_hours=${1:6})",
+      "insertTextRules": "InsertAsSnippet",
+      "documentation": {
+        "value": "sleep(sleep_hours=6) -> None\n\nWaits 5 minutes to allow pending logs or API transmissions to complete, then enters deep sleep.\n\nArgs:\n  sleep_hours (int): Duration to sleep in hours.\n\nNotes:\n  Uses machine.deepsleep() with millisecond precision. Compatible with ESP32 MicroPython."
+      }
+    }
+  ]
+}

@@ -1,0 +1,25 @@
+﻿{
+  "supported_versions": [
+    "1.0"
+  ],
+  "monaco_editor_suggestions": [
+    {
+      "label": "LedClient",
+      "kind": "Class",
+      "insertText": "LedClient()",
+      "insertTextRules": "InsertAsSnippet",
+      "documentation": {
+        "value": "Client for controlling a single NeoPixel LED. Defaults to GPIO 48."
+      }
+    },
+    {
+      "label": "show",
+      "kind": "Method",
+      "insertText": "show(${1:color})",
+      "insertTextRules": "InsertAsSnippet",
+      "documentation": {
+        "value": "Set the NeoPixel to the given RGB tuple, e.g. (255, 0, 0) for red."
+      }
+    }
+  ]
+}
