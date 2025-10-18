@@ -188,15 +188,18 @@ class LteModuleA7670:
         """
         Initialize the LTE module.
         """
-        self.at("AT", tries=4, timeout_ms=9000)
-        self.at('ATE0')  # Disable command echo
-        self.at('AT+CMEE=2') # human-readable errors
-
-        # SIM ready
-        if not self._wait_for_cpin_ready():
-            time.sleep(60)  # sleep 60 seconds, try again
-            self._initialize()
-
+        while True:
+            self.at("AT", tries=4, timeout_ms=9000)
+            self.at("ATE0")  # Disable command echo
+            self.at("AT+CMEE=2")  # human-readable errors
+    
+            # SIM ready
+            if self._wait_for_cpin_ready():
+                return  # success
+    
+            print(f"SIM not ready, retrying in 60 seconds... (attempt {attempt + 1})")
+            time.sleep(60)
+    
     def _restart(self):
         # Assert PWRKEY low for 1–2 seconds
         self.pwr.off()
